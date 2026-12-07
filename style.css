@@ -22,6 +22,6 @@ header,footer{background:none;border:0}
 main{padding-block:.8rem 2rem}
 .hero,article section{background:var(--doc-paper);border:1px solid var(--doc-line);border-radius:1rem;box-shadow:none;padding:var(--doc-pad)}
 .hero p{color:var(--doc-secondary)}
-nav[aria-label="Site pages"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
-nav[aria-label="Languages"] a{padding:.35rem .65rem}
-@media(max-width:34rem){nav[aria-label="Site pages"]{grid-template-columns:1fr}}
+header .shell>nav:first-of-type{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+header .shell>nav:nth-of-type(2) a{padding:.35rem .65rem}
+@media(max-width:34rem){header .shell>nav:first-of-type{grid-template-columns:1fr}}
